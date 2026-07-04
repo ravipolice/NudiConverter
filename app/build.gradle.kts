@@ -3,6 +3,7 @@ plugins {
     alias(libs.plugins.kotlin.android)
     alias(libs.plugins.kotlin.compose)
     alias(libs.plugins.hilt)
+    alias(libs.plugins.google.services)
     id("kotlin-kapt") // Maintaining KAPT for Nudi as originally written
 }
 
@@ -70,7 +71,15 @@ dependencies {
 
     // Hilt
     implementation(libs.hilt.android)
+    implementation(libs.hilt.navigation.compose)
     kapt(libs.hilt.compiler)
+
+    // Firebase
+    implementation(platform(libs.firebase.bom))
+    implementation(libs.firebase.auth)
+
+    // Google Sign-In
+    implementation(libs.play.auth)
     
     // PDF & DOCX (Manual versions as they are specific to this module)
     implementation("com.tom-roush:pdfbox-android:2.0.27.0")

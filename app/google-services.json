@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "825999409534",
+    "project_id": "nudi-converter",
+    "storage_bucket": "nudi-converter.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:825999409534:android:1c7f4755c59f4aa6faf32f",
+        "android_client_info": {
+          "package_name": "com.example.nudiconverter"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "825999409534-fc814fdpf66dq9a36rh6cq9tb9pcvlsl.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA1QUy8RWJuuWjPBF9wqX7w4ZspN-GsJd4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "825999409534-fc814fdpf66dq9a36rh6cq9tb9pcvlsl.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
